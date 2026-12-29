@@ -1,0 +1,1 @@
+Unix socket listener for tmux panes that ingests HAR entries, skips hash-prefixed comment lines, and streams timing summaries as NDJSON.
